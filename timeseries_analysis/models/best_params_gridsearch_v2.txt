@@ -1,0 +1,35 @@
+======================================================================
+GridSearchCV V2 최적 하이퍼파라미터 (정밀 튜닝)
+======================================================================
+
+학습 시간: 23.2분
+CV 폴드 수: 5
+탐색한 조합: 3600개
+
+최적 파라미터:
+  bootstrap: False
+  max_depth: 18
+  max_features: 8
+  min_samples_leaf: 1
+  min_samples_split: 2
+  n_estimators: 150
+
+성능:
+  Test MAE:  0.02
+  Test RMSE: 0.16
+  Test R²:   0.999998
+
+V1 대비 개선:
+  MAE:  +98.21%
+  RMSE: +94.52%
+  R²:   +0.0723%
+
+Features (8개):
+  - humidity: 0.5210
+  - hour: 0.2271
+  - leaf_temp: 0.1334
+  - day_of_year: 0.0532
+  - co2: 0.0406
+  - temperature: 0.0241
+  - month: 0.0006
+  - growth_stage_encoded: 0.0000

@@ -1,0 +1,183 @@
+{
+    "images": {
+        "image_id": 34579,
+        "farm_id": "AIF005",
+        "crops_id": "C22_B02",
+        "crops": "딸기",
+        "kind_type": "금실",
+        "file_path": "/cropsImages/B/B02/AIF005/C22",
+        "fname": "C22_B02_001_210826154651.jpg",
+        "fext": "jpg",
+        "width": "1510",
+        "height": "2062",
+        "create_date": "2021-10-05",
+        "date_captured": "2021-08-26 15:46:51",
+        "growth_stage": "정식기",
+        "leaf": "1",
+        "plant_body": "0"
+    },
+    "envrionments": [
+        {
+            "farm_id": "AIF005",
+            "receive_date": "2021-08-26 15:46:28",
+            "id": 0,
+            "ti_value": "36.0",
+            "hi_value": "41",
+            "ci_value": "415",
+            "ir_value": "173",
+            "tl_value": "33.6",
+            "ei_value": null,
+            "pl_value": null
+        },
+        {
+            "farm_id": "AIF005",
+            "receive_date": "2021-08-26 15:42:29",
+            "id": 1,
+            "ti_value": "36.0",
+            "hi_value": "42",
+            "ci_value": "421",
+            "ir_value": "177",
+            "tl_value": "33.6",
+            "ei_value": null,
+            "pl_value": null
+        }
+    ],
+    "growth_index": {
+        "corps_id": "C22_B02",
+        "measured_date": null,
+        "stem_length": null,
+        "leaf_cnt": null,
+        "leaf_width": null,
+        "leaf_length": null,
+        "stem_thick": null,
+        "fr_weight": null
+    },
+    "etc_infor": {
+        "corps_id": "C22_B02",
+        "create_date": "",
+        "inform": ""
+    },
+    "annotations": [
+        {
+            "segmentation": [
+                697.09,
+                624.65,
+                952.18,
+                624.65,
+                952.18,
+                834.52,
+                697.09,
+                834.52
+            ],
+            "area": 53535.73,
+            "bbox": [
+                697.09,
+                624.65,
+                255.09,
+                209.87
+            ],
+            "isCrowd": 0,
+            "id": 0,
+            "image_id": 34579,
+            "category_id": 0
+        },
+        {
+            "segmentation": [
+                288.16,
+                325.36,
+                605.29,
+                325.36,
+                605.29,
+                462.95,
+                288.16,
+                462.95
+            ],
+            "area": 43635.29,
+            "bbox": [
+                288.16,
+                325.36,
+                317.14,
+                137.59
+            ],
+            "isCrowd": 0,
+            "id": 1,
+            "image_id": 34579,
+            "category_id": 1
+        },
+        {
+            "segmentation": [
+                493.64,
+                503.51,
+                633.78,
+                503.51,
+                633.78,
+                617.69,
+                493.64,
+                617.69
+            ],
+            "area": 16001.18,
+            "bbox": [
+                493.64,
+                503.51,
+                140.14,
+                114.18
+            ],
+            "isCrowd": 0,
+            "id": 2,
+            "image_id": 34579,
+            "category_id": 2
+        },
+        {
+            "segmentation": [
+                650.29,
+                768.18,
+                787.37,
+                768.18,
+                787.37,
+                1115.47,
+                650.29,
+                1115.47
+            ],
+            "area": 47606.51,
+            "bbox": [
+                650.29,
+                768.18,
+                137.08,
+                347.29
+            ],
+            "isCrowd": 0,
+            "id": 3,
+            "image_id": 34579,
+            "category_id": 3
+        }
+    ],
+    "licenses": [
+        {
+            "id": 1,
+            "name": "CCMediaService",
+            "url": ""
+        }
+    ],
+    "categories": [
+        {
+            "id": 0,
+            "name": "잎",
+            "supercategory": "none"
+        },
+        {
+            "id": 1,
+            "name": "잎",
+            "supercategory": "none"
+        },
+        {
+            "id": 2,
+            "name": "줄기",
+            "supercategory": "none"
+        },
+        {
+            "id": 3,
+            "name": "줄기",
+            "supercategory": "none"
+        }
+    ]
+}

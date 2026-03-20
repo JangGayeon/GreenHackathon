@@ -1,0 +1,34 @@
+======================================================================
+RandomizedSearchCV 최적 하이퍼파라미터
+======================================================================
+
+학습 시간: 0.4분
+CV 폴드 수: 3
+랜덤 샘플링 횟수: 100개
+
+최적 파라미터:
+  max_depth: 13
+  max_features: 5
+  min_samples_leaf: 1
+  min_samples_split: 5
+  n_estimators: 338
+
+성능:
+  Test MAE:  1.25
+  Test RMSE: 2.99
+  Test R²:   0.9992
+
+베이스라인 대비 개선:
+  MAE:  +29.77%
+  RMSE: +42.02%
+  R²:   +0.15%
+
+Features (8개):
+  - growth_stage_encoded: 0.0004
+  - temperature: 0.1372
+  - humidity: 0.4036
+  - co2: 0.1023
+  - leaf_temp: 0.0653
+  - hour: 0.2330
+  - month: 0.0060
+  - day_of_year: 0.0521

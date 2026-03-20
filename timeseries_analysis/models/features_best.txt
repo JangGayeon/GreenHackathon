@@ -1,0 +1,13 @@
+# Best Model: all_features
+# Test R²: 0.9977
+# Test MAE: 1.78
+
+Features:
+  - growth_stage_encoded
+  - temperature
+  - humidity
+  - co2
+  - leaf_temp
+  - hour
+  - month
+  - day_of_year

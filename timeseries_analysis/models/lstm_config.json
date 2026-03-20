@@ -1,0 +1,19 @@
+{
+  "seq_length": 24,
+  "cont_features": [
+    "temperature",
+    "humidity",
+    "co2",
+    "leaf_temp",
+    "hour",
+    "month",
+    "day_of_year"
+  ],
+  "cat_feature": [
+    "growth_stage_encoded"
+  ],
+  "target": "irradiance",
+  "test_mae": 35.69921492045955,
+  "test_rmse": 44.84560417222915,
+  "test_r2": 0.513209501755792
+}

@@ -1,0 +1,14 @@
+# Ignore image data files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.bmp
+*.webp
+
+# Ignore Python specific files (optional but good practice)
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
